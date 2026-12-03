@@ -24,9 +24,10 @@ Aplikasi ini mendeteksi bentuk gestur jari tangan secara *real-time* melalui web
 * **Netral:** Telapak tangan terbuka santai (menghentikan nada / posisi istirahat)
 
 ## Cara Menjalankan Proyek
+
 Pastikan **Python 3.10 atau 3.11** sudah terpasang di komputer Anda.
 
-1. **Clone atau Unduh Repositori ini:**
+1. **Unduh / Clone Repositori ini** (bisa juga lewat tombol hijau **Code > Download ZIP** di atas):
    ```bash
-   git clone [https://github.com/USERNAME_ANDA/NAMA_REPO_ANDA.git](https://github.com/USERNAME_ANDA/NAMA_REPO_ANDA.git)
-   cd NAMA_REPO_ANDA
+   git clone [https://github.com/haykalraditia87-netizen/tubes-ai-piano-chord-knn.git](https://github.com/haykalraditia87-netizen/tubes-ai-piano-chord-knn.git)
+   cd tubes-ai-piano-chord-knn
