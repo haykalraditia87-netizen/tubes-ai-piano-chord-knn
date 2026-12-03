@@ -29,5 +29,5 @@ Pastikan **Python 3.10 atau 3.11** sudah terpasang di komputer Anda.
 
 1. **Unduh / Clone Repositori ini** (bisa juga lewat tombol hijau **Code > Download ZIP** di atas):
    ```bash
-   git clone [https://github.com/haykalraditia87-netizen/tubes-ai-piano-chord-knn.git](https://github.com/haykalraditia87-netizen/tubes-ai-piano-chord-knn.git)
+  git clone [https://github.com/haykalraditia87-netizen/tubes-ai-piano-chord-knn.git] (https://github.com/haykalraditia87-netizen/tubes-ai-piano-chord-knn.git)
    cd tubes-ai-piano-chord-knn
