@@ -3,9 +3,9 @@
 Proyek Tugas Besar Mata Kuliah Kecerdasan Buatan (Tahun Akademik 2026-2027) — Universitas Telkom.
 
 ## Anggota Kelompok
-1. **Nama Anggota 1** (NIM) - Kontribusi: ...
-2. **Nama Anggota 2** (NIM) - Kontribusi: ...
-3. **Nama Anggota 3** (NIM) - Kontribusi: ...
+1. Haykal Ihsan Raditya - 101032430011 - Kontribusi: Merancang sistem AI
+2. Fito Meindita Hasan (NIM) - Kontribusi: ...
+3. Danu Yoda Lingga (NIM) - Kontribusi: ...
 
 ## Deskripsi Sistem
 Aplikasi ini mendeteksi bentuk gestur jari tangan secara *real-time* melalui webcam dan menerjemahkannya menjadi nada akor piano berkelanjutan (*continuous sustain*).
@@ -14,7 +14,7 @@ Aplikasi ini mendeteksi bentuk gestur jari tangan secara *real-time* melalui web
 * **Sintesis Audio:** Menggunakan pembangkit gelombang harmonik *real-time* (`sounddevice`) untuk menghasilkan suara piano dengan transisi *fade-in/fade-out* halus.
 
 ## Daftar Gestur Jari (Mapping Chord)
-*(Sesuaikan daftar ini dengan gestur tangan yang Anda rekam di dataset)*
+
 * **Chord C:** ... (1 jari telunjuk)
 * **Chord G:** ... (2 jari peace)
 * **Chord Am:** ... (3 jari)
